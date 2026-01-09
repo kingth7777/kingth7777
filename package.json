@@ -1,0 +1,12 @@
+{
+  "name": "error-handling-improvements",
+  "version": "1.0.0",
+  "description": "Demonstrating error handling improvements in various scenarios",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["error-handling", "best-practices"],
+  "author": "",
+  "license": "ISC"
+}
